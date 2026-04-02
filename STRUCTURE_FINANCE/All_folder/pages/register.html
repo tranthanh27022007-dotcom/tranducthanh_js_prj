@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="/All_folder/css/register.css" />
+  <body>
+    <section class="section">
+      <div class="section-icon">
+        <img
+          class="section-img-icon"
+          src="/All_folder/assets/icons/icon_rikkei_Cnm.png"
+          alt="Logo"
+        />
+        <span class="span-1">Rikkei</span>
+        <span class="span-2">Cinema</span>
+      </div>
+      <div class="section-links">
+        <div clas s="section-link">
+          <a class="section-link-1" href="">Trang chủ</a>
+          <a class="section-link-1" href="">Thông tin</a>
+          <a class="section-link-1" href="">Liên hệ</a>
+        </div>
+        <a class="section-link-2" href="/All_folder/pages/login.html"
+          >Đăng nhập</a
+        >
+      </div>
+    </section>
+    <div class="login-page">
+      <div class="register-card">
+        <h2>Tạo tài khoản mới</h2>
+        <p class="subtitle">Đăng ký để đặt vé xem phim ngay hôm nay</p>
+
+        <form>
+          <div class="form-group">
+            <label>Họ và tên</label>
+            <input id="input-name" type="text" placeholder="Nguyễn Văn A" />
+          </div>
+
+          <div class="form-group">
+            <label>Email</label>
+            <input
+              id="input-email"
+              type="email"
+              placeholder="email@example.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Mật khẩu</label>
+            <div class="input-wrapper">
+              <input
+                id="input-password-1"
+                type="password"
+                placeholder="******"
+              />
+              <img
+                src="/All_folder/assets/icons/icon_matgach.png"
+                class="input-icon-img"
+                alt="Mắt gạch"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Xác nhận mật khẩu</label>
+            <div class="input-wrapper">
+              <input
+                id="input-password-2"
+                type="password"
+                placeholder="******"
+              />
+              <img
+                src="/All_folder/assets/icons/icon_matgach.png"
+                class="input-icon-img"
+                alt="Mắt gạch"
+              />
+            </div>
+          </div>
+
+          <div class="agreement">
+            <input type="checkbox" id="check" />
+            <label for="check">
+              Tôi đồng ý với
+              <a href="#" class="highlight">điều khoản sử dụng</a> và chính sách
+              bảo mật của CineEdu.
+            </label>
+          </div>
+
+          <button type="submit" class="btn-reg">
+            Đăng ký
+            <img
+              src="/All_folder/assets/icons/icon_muiten2.png"
+              class="btn-icon-img"
+              alt="mũi tên 2"
+            />
+          </button>
+
+          <p class="footer-text">
+            Đã có tài khoản?
+            <a href="/All_folder/pages/login.html" class="in-highlight"
+              >Đăng nhập ngay</a
+            >
+          </p>
+        </form>
+      </div>
+
+      <p class="copyright">© 2026 RikkeiEdu. Tất cả quyền được bảo mật.</p>
+    </div>
+    <script src="/All_folder/js/register.js"></script>
+  </body>
+</html>

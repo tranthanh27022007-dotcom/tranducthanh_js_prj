@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+body {
+    background: linear-gradient(145deg,rgba(35, 15, 17, 0.8),rgba(35, 15, 17, 0.5));
+}
+.section {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 40px;
+    background-color:#181111;
+}
+.section-icon {
+    font-family: Inter, sans-serif;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.section-img-icon {
+    width: 25px;
+    height: 20px;
+}
+.span-1 {
+    font-size: 20px;
+    font-weight: 900;
+    color: #ffff;
+    
+}
+.span-2 {
+    color: #E60A15;
+    font-size: 20px;
+    font-weight: 900;
+}
+.section-links {
+    font-family: Inter, sans-serif;
+    display: flex;
+    gap: 32px;
+}
+.section-link {
+    display: flex;
+    gap: 36px;
+}
+.section-link-1 {
+    color: white;
+    text-decoration: none;
+    padding: 9.5px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-style: medium;
+    line-height: 21px;
+}
+.section-link-2 {
+    padding: 9.5px 24px;
+    color: white;
+    background: #E70814;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-style: medium;
+    line-height: 21px;
+}
+.main {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,rgba(35, 15, 17, 0.8), rgba(35, 15, 17, 0.5));
+}
+.login-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: #181111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+    border: 1px solid #2a1f1f;
+}
+
+.card-header {
+    width: 100%;
+    height: 159px;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: -15px;
+}
+
+.header-img {
+    height: 100%;
+    width: 474px;
+    object-fit: cover;
+}
+.card-body {
+    padding: 30px 40px; 
+    color: white;
+}
+
+.welcome-title {
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-label {
+    display: block;
+    font-size: 0.85rem;
+    color: #E2E8F0;
+    margin-bottom: 6px;
+    text-align: left;
+}
+
+.input-wrapper {
+    position: relative; 
+    width: 100%;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 45px 14px 15px;
+    background-color: #271B1B; 
+    border: 1px solid #553A3B;
+    border-radius: 8px;
+    color: white;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-wrapper input:focus {
+    border-color: #e50914; 
+}
+
+.input-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%); 
+    width: 20px; 
+    height: auto;
+    opacity: 0.6;
+}
+
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: #BB9B9C;
+    margin-top: -5px;
+    margin-bottom: 20px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+    cursor: pointer;
+    border: 1px solid #553A3B;
+    accent-color: #e50914;
+}
+
+.forgot-password {
+    color: #BB9B9C;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    color: white;
+}
+
+.btn-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px; 
+    width: 100%;
+    padding: 14px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-icon {
+    width: 18px; 
+    height: auto;
+    filter: brightness(0) invert(1); /* Mẹo: Nếu icon của bạn màu đen, dòng này sẽ biến nó thành màu trắng */
+    display: inline-block;
+}
+
+.btn-submit:hover {
+    background-color: #f40a16;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(229, 9, 20, 0.4);
+}
+
+.footer-text {
+    font-family: Inter, sans-serif;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #ccc;
+    margin-top: 25px;
+}
+
+.register-link {
+    color: #e50914; 
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+

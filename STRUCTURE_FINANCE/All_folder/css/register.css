@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+body {
+    background: linear-gradient(145deg,rgba(35, 15, 17, 0.8),rgba(35, 15, 17, 0.5));
+}
+.section {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 40px;
+    background-color:#181111;
+}
+.section-icon {
+    font-family: Inter, sans-serif;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.section-img-icon {
+    width: 25px;
+    height: 20px;
+}
+.span-1 {
+    font-size: 20px;
+    font-weight: 900;
+    color: #ffff;
+    
+}
+.span-2 {
+    color: #E60A15;
+    font-size: 20px;
+    font-weight: 900;
+}
+.section-links {
+    font-family: Inter, sans-serif;
+    display: flex;
+    gap: 32px;
+}
+.section-link {
+    display: flex;
+    gap: 36px;
+}
+.section-link-1 {
+    color: white;
+    text-decoration: none;
+    padding: 9.5px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-style: medium;
+    line-height: 21px;
+}
+.section-link-2 {
+    padding: 9.5px 24px;
+    color: white;
+    background: #E70814;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-style: medium;
+    line-height: 21px;
+}
+.login-page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+    url('/All_folder/assets/images/img_rapchieuphim.png') no-repeat center center/cover;
+    font-family: Inter, sans-serif;
+}
+
+.register-card {
+    background-color: rgba(15, 23, 42, 0.9); 
+    padding: 40px;
+    border-radius: 8px;
+    width: 400px;
+    color: white;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px); 
+}
+
+h2 { 
+    text-align: center; 
+    margin: 0; 
+    font-size: 28px; 
+}
+.subtitle { 
+    text-align: center; 
+    color: #94a3b8; 
+    font-size: 14px; 
+    margin-bottom: 25px; 
+}
+.form-group { 
+    margin-bottom: 15px;
+}
+.form-group label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-size: 14px; 
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.input-wrapper { 
+    position: relative; 
+}
+.input-wrapper i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #64748b;
+    cursor: pointer;
+}
+
+.btn-reg {
+    width: 100%;
+    padding: 15px;
+    background-color: red; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-reg:hover { 
+    background-color: red; 
+}
+
+.agreement { 
+    font-size: 12px; 
+    color: #94a3b8; 
+    margin-top: 15px; 
+    display: flex; 
+    gap: 8px; 
+    accent-color: #e50914;
+}
+.highlight { 
+    text-decoration: none;
+    color: red; 
+}
+.in-highlight {
+    text-decoration: none;
+    color: red;
+}
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.input-icon-img {
+    position: absolute;
+    right: 15px;         
+    top: 50%;            
+    transform: translateY(-50%);
+    width: 20px;         
+    height: auto;
+    cursor: pointer;
+    opacity: 0.7;       
+    transition: 0.3s;
+}
+
+.input-icon-img:hover {
+    opacity: 1;         
+}
+
+.btn-icon-img {
+    width: 18px;        
+    height: auto;
+    filter: brightness(0) invert(1); 
+}
+
+input[type="password"], 
+input[type="text"] {
+    padding-right: 45px !important; 
+}
+.footer-text { 
+    text-align: center; 
+    font-size: 14px; 
+    margin-top: 20px; 
+    color: #94a3b8; 
+}
+.copyright { 
+    color: #64748b; 
+    font-size: 12px;
+    margin-top: 20px; 
+}
+
